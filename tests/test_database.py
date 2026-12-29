@@ -13,3 +13,4 @@ def test_database_connection():
     assert result is not None
     assert result[0] == "crypto_market_data"
     assert result[1] == os.environ["DB_USER"]
+
